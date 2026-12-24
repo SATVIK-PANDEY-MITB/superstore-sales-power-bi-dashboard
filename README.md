@@ -139,7 +139,7 @@ The report has one page with these visuals:
 ## Repository Structure
 
 ```text
-Superstore_Sales_Intelligence_Dashboard/
+superstore-sales-power-bi-dashboard/
 ├── README.md
 ├── superstore.csv
 ├── E-COMMERCE SALES PERFORMANCE DASHBOARD.pbix
@@ -155,7 +155,7 @@ Superstore_Sales_Intelligence_Dashboard/
 1. Download the repository with **Code > Download ZIP** and extract it, or clone it:
 
    ```bash
-   git clone https://github.com/SATVIK-PANDEY-MITB/Superstore_Sales_Intelligence_Dashboard.git
+   git clone https://github.com/SATVIK-PANDEY-MITB/superstore-sales-power-bi-dashboard.git
    ```
 
 2. Install [Power BI Desktop](https://www.microsoft.com/power-platform/products/power-bi/desktop) (Windows).

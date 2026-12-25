@@ -141,6 +141,7 @@ The report has one page with these visuals:
 ```text
 superstore-sales-power-bi-dashboard/
 ├── README.md
+├── LICENSE
 ├── superstore.csv
 ├── E-COMMERCE SALES PERFORMANCE DASHBOARD.pbix
 └── E-COMMERCE SALES PERFORMANCE DASHBOARD SCREENSHOT.png
@@ -187,6 +188,12 @@ Dates in the CSV use the day-month-year format (`DD-MM-YYYY`). If you get date e
 ## Conclusion
 
 The dashboard brings $2.30M in sales and $286K in profit into a single page. It shows where revenue comes from, which products earn the most, and where discounts and low margins deserve a closer look.
+
+---
+
+## License
+
+The dashboard design and documentation are available under the [MIT License](LICENSE). The license does not cover `superstore.csv` or the copy of that data inside the `.pbix` file, because the original source and license of the dataset are not recorded.
 
 ---
 
